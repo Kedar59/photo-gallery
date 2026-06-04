@@ -1,5 +1,5 @@
 import { useState, useEffect } from 'react';
-import type { Photo } from '../types/photo';
+import type { Photo } from '../types/gallery';
 
 export default function useFetchPhotos() {
 	const [isLoading, setLoading] = useState(false);
